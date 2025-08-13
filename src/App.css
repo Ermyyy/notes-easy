@@ -1,0 +1,13 @@
+.app {
+  font-family: system-ui, sans-serif;
+  background-color: #f4f4f4;
+  min-height: 100vh;
+  
+  color: #333;
+}
+
+.main {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
